@@ -1,0 +1,11 @@
+extracted_features/
+cv_venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Old drafts
+CV_Assignment_2.ipynb
+CV_Assignment_2_finished.ipynb
+CV_Assignment_2_finished-2.ipynb
+adi_subniission_assigment_2.ipynb
